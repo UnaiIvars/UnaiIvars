@@ -1,24 +1,24 @@
 # Unai Ivars
 
-Software Developer
+### Desarrollador Web Junior | Full Stack
 
-Desarrollo aplicaciones web y proyectos full-stack, explorando nuevas tecnologías y buenas prácticas de desarrollo.
+Técnico Superior en Desarrollo de Aplicaciones Web (DAW), titulado en 2026.
 
-## Tecnologías
+Me interesa el desarrollo de aplicaciones web, tanto frontend como backend. He desarrollado proyectos personales utilizando JavaScript, TypeScript, React, Next.js, PHP y bases de datos SQL.
 
-TypeScript · Next.js · React · PHP · MySQL · JavaScript · CSS · Java
+### Tecnologías
+- **Frontend:** HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Angular.
+- **Backend:** Java, Spring, PHP.
+- **Bases de datos:** MySQL, PostgreSQL, Supabase.
+- **Herramientas:** Git, GitHub, VS Code.
 
-## Proyectos destacados
+### Proyectos destacados
+- VigorNova — Plataforma de entrenamiento y nutrición.
+- Juntia — Aplicación web para organizar viajes y reservas.
 
-* [VigorNova](https://github.com/UnaiIvars/VigorNova)
-  Plataforma web de entrenamiento y nutrición.
+### Portfolio
+[Consultar mi portfolio personal](https://unai-portfolio.vercel.app/)
 
-* [Juntia](https://github.com/UnaiIvars/Juntia)
-  Aplicación web para organizar y gestionar viajes y reservas.
-
-* [Portfolio](https://unai-portfolio.vercel.app/)
-  Puedes consultar mi portfolio personal para conocer más sobre mis proyectos, tecnologías y formación.
-
-## Contacto
-
-* [LinkedIn](https://www.linkedin.com/in/unaiivarsdonaire/)
+### Contacto
+[LinkedIn](https://www.linkedin.com/in/unaiivarsdonaire/)
+[GitHub](https://github.com/UnaiIvars)
